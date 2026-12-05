@@ -1,7 +1,6 @@
-# E-Commerce Customer Analytics with dbt + DuckDB
+# Customer Lifecycle Analytics and Dimensional Modeling
 
-This repo explores customer behavior and lifecycle analytics using two real-world datasets.  
-Built using `dbt`, `DuckDB`, `Pandas`, and `scikit-learn` — with a focus on actionable insights and machine learning.
+Two case studies connecting dimensional modeling, customer lifecycle metrics, and statistical analysis using public datasets. The project uses dbt and DuckDB for transformation, with Python for exploratory analysis and predictive modeling.
 
 ---
 
@@ -9,7 +8,7 @@ Built using `dbt`, `DuckDB`, `Pandas`, and `scikit-learn` — with a focus on ac
 
 Using the [Customer Personality dataset](https://www.kaggle.com/datasets/imakash3011/customer-personality-analysis) to:
 
-- Define churn using a recency threshold
+- Define an inactivity-based churn proxy using a recency threshold (not observed subscription cancellations)
 - Analyze churn trends by demographic groups (age, income, education)
 - Perform cohort analysis and retention breakdowns
 
@@ -55,6 +54,8 @@ Using the [Olist dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecom
 - Features: num_orders, avg_order_value, tenure_days, recency_days
 - Model: `scikit-learn` Linear Regression
 - R²: **0.985**, MAE: ~$4, RMSE: ~$25
+
+The reported metrics are exploratory; temporal validation and checks for target leakage are needed before interpreting them as evidence of future predictive performance.
 
 Output:
 
@@ -116,6 +117,6 @@ dbt build
 
 ## Author
 
-**Built with ❤️ by Melissa Nicholas**  
-Senior BI Engineer | Data Nerd | Dashboard Whisperer  
+**Melissa Nicholas**  
+Senior Analytics Engineer | Applied Statistician | Data Nerd & Systems Thinker  
 [Connect on LinkedIn](https://www.linkedin.com/in/melissa-nicholas-7a143593/)
