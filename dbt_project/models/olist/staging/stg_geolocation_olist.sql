@@ -1,3 +1,5 @@
+{{ config(enabled=var('include_geolocation', false)) }}
+
 with source as (
     select
         "geolocation_zip_code_prefix",
