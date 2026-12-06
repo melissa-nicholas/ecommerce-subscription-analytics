@@ -92,6 +92,8 @@ ecommerce-subscription-analytics/
 
 ## How to Run
 
+The large Olist geolocation CSV is intentionally excluded from Git. Geolocation staging is disabled by default; to enable it, download `olist_geolocation_dataset.csv` from the linked Olist dataset into `dbt_project/seeds/olist/` and run `dbt build --profiles-dir . --vars '{include_geolocation: true}'` from `dbt_project`. The customer value analysis does not require this seed.
+
 ```bash
 git clone https://github.com/melissa-nicholas/ecommerce-subscription-analytics.git
 cd ecommerce-subscription-analytics
